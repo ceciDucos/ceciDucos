@@ -1,11 +1,12 @@
+
 <div align="center">
 
-<h1> Hi, I'm Cecilia 👋 </h1>
+<h1>Hi, I'm Cecilia 👋</h1>
 
-**Senior Angular Developer · AI-Assisted Developer · 🇺🇾**
+**Software Engineer · Software Architecture · Enterprise Modernization · AI-Assisted Engineering**
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK"><strong>LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/cecilia-ducos/"><strong>LinkedIn</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://ceciliaducos.com"><strong>ceciliaducos.com</strong></a>
 </p>
@@ -14,54 +15,81 @@
 
 ## About Me
 
-I'm a Senior Angular Developer with 6+ years of experience building and modernizing enterprise web applications.
+I'm a Software Engineer with over seven years of experience developing, modernizing, and evolving enterprise software applications within international teams.
 
-My work goes beyond feature development: I define frontend architecture, plan migrations and upgrades, review both AI-generated and hand-written code, and contribute to release and monitoring processes to reduce production risk.
+My experience spans software architecture, application development, technology migrations, observability, identity and access management, and delivery automation.
 
-I work closely with engineering, design, QA, and compliance teams to take products from requirements to production. I care about maintainable architecture, accessible interfaces, and practical solutions to complex problems.
+I believe effective engineering goes beyond writing code. It requires understanding business requirements, evaluating technical alternatives, communicating decisions clearly, and building maintainable, scalable, and reliable software.
 
-## Tech Stack
+I integrate artificial intelligence into my engineering workflows to automate repetitive tasks, improve productivity, and focus on complex technical challenges that require deeper analysis and engineering judgment.
 
-**Frontend**
+## Engineering Expertise
 
-Angular (16–22) · TypeScript · RxJS · Reactive Forms · Signal Forms · Standalone Components · OnPush · SCSS · Angular Material · Accessibility (WCAG)
+### Software Engineering & Architecture
 
-**Architecture & APIs**
+Modular Architecture · Component-Based Architecture · Reactive Programming · API Integration · Separation of Concerns · Scalability & Maintainability · Architectural Decision-Making
 
-Frontend Architecture · REST APIs · Authentication Flows · Error Handling · Reactive State Management · Shared Libraries · Library Migrations · Frontend Upgrade Strategies
+**Technologies:** Angular · TypeScript · JavaScript · Java · RxJS
 
-**Testing**
+### Enterprise Modernization
 
-Jasmine · Karma
+Legacy Systems · Framework Upgrades · Library Migrations · Dependency Management · Refactoring · Technical Debt Management · Migration Strategies
 
-**AI-Assisted Development**
+### Artificial Intelligence & Automation
 
-GitHub Copilot · Claude Code · Claude Design · Kimi · AI-assisted Coding · Code Review and Validation
+AI-Assisted Engineering · Generative AI · Prompt Engineering · Workflow Automation · AI-Generated Code Review & Validation
 
-**DevOps & Monitoring**
+**Tools:** Claude Code · GitHub Copilot · Kimi
 
-Git · GitHub · Jenkins · CircleCI · GitHub Actions · Octopus Deploy · Splunk · Dynatrace · Observe · Heap
+### Observability & Performance
 
-## What I'm Working On
+Application Performance Monitoring (APM) · Log Analysis · Root Cause Analysis · Performance Optimization · Troubleshooting
 
-- Building and modernizing production Angular applications
-- Defining frontend architecture and shared-library strategies
-- Reviewing and refining AI-generated code at scale
-- Supporting releases and monitoring production applications
-- Mentoring developers and sharing practical approaches to technical problems
-- Exploring AI integrations and solutions that improve development workflows
+**Tools:** Splunk · Dynatrace · Observe · Heap
+
+### Identity & Access Management
+
+Authentication · Authorization · OAuth 2.0 · OpenID Connect · JWT · Identity Provider Integration · Role-Based Access Control
+
+**Tools:** Okta
+
+### DevOps & Cloud
+
+CI/CD · Deployment Automation · Containerization · Environment Management
+
+**Tools:** Git · Docker · AWS · GitLab · GitHub Actions · Jenkins · CircleCI · Octopus Deploy
+
+### Software Quality & Testing
+
+Automated Testing · Unit Testing · End-to-End Testing · Regression Testing · Code Review · Accessibility
+
+**Tools:** Jasmine · Karma · Cypress
+
+### Technology & Business Alignment
+
+Requirements Engineering · Technical Communication · Cross-functional Collaboration · Technical Decision-Making · Technical Mentoring
+
+## Current Areas of Study
+
+- Software Architecture & System Design
+- AI Architecture & Agentic Systems
+- Large Language Model Integration
+- Multi-Provider AI Solutions
+- Cloud Architecture
+- AI Evaluation & Governance
+- Western and Chinese AI Ecosystems
 
 ## Beyond Code
 
 - 🎾 Amateur tennis player
 - 🧉 Uruguayan mate enthusiast
 - 🌎 Experienced working with international and multicultural teams
-- 💬 Open to discussing software development, new ideas, AI integrations, and technical solutions
+- 📚 Continuous learner
+- 🇨🇳 Currently learning Mandarin Chinese
 
+## No idea is too big or too small to explore
 
-## No idea is too big or too small to explore 
 Have one? Let's talk.
 
 - 🌐 [ceciliaducos.com](https://ceciliaducos.com)
-- 💼 [LinkedIn](https://linkedin.com/in/YOUR_LINK)
-
+- 💼 [LinkedIn](https://www.linkedin.com/in/cecilia-ducos/)
